@@ -25,13 +25,6 @@ pipeline {
                 sh 'mvn package'
             }
         }
-
-        // Étape temporaire pour tester l'email
-        stage('Test notification email') {
-            steps {
-                sh 'exit 1'
-            }
-        }
     }
 
     post {
